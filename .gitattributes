@@ -9,3 +9,7 @@
 /.cursor/plans/** export-ignore
 /.opencode/plans export-ignore
 /.opencode/plans/** export-ignore
+# BEGIN dev agent-history
+"/.specstory" export-ignore
+"/.specstory/**" export-ignore
+# END dev agent-history

@@ -16,3 +16,8 @@ raycast/extension/.build/
 
 # Python packaging verification caches
 __pycache__/
+# BEGIN dev agent-history
+/.specstory/history
+/.claude/plans
+/.codex/plans
+# END dev agent-history
